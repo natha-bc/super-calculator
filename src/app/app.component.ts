@@ -146,10 +146,8 @@ export class AppComponent {
    * Remember to handle the edge case where the display is '0'.
    */
   pressToggleSign(): void {
-    // TODO: implement me!
-    // Step 1 – convert this.display to a number
-    // Step 2 – multiply by -1
-    // Step 3 – assign the result back to this.display (as a string)
+    const result = parseFloat(this.display) * -1;
+    this.display = result === 0 ? '0' : result.toString();
   }
 
   /**
